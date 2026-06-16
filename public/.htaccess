@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# 301 Redirect non-www to www
+RewriteCond %{HTTP_HOST} ^qmovies\.net [NC]
+RewriteRule ^(.*)$ https://www.qmovies.net/$1 [L,R=301]
