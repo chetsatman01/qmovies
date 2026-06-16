@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(?!qmovies\\.org).*"
+        }
+      ],
+      "destination": "https://qmovies.org/:path*",
+      "statusCode": 301
+    }
+  ]
+}
